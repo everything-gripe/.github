@@ -16,6 +16,7 @@ The Everything organization includes the following repositories:
 - [Tildes for Everything](https://github.com/everything-gripe/tildes-for-everything): Wraps Tildes in an Everything API, allowing easy integration with the Tildes site.
 - [Lemmy for Everything](https://github.com/everything-gripe/lemmy-for-everything): Wraps Lemmy in an Everything API, allowing easy integration with Lemmy instances.
 - [Kbin for Everything](https://github.com/everything-gripe/kbin-for-everything): Wraps Kbin in an Everything API, allowing easy integration with Kbin.
+- PieFed for Everything: Scaffolded PieFed `/api/alpha` adapter (comment `body` vs Lemmy `content`, federated lookups via the PieFed host). Source lives under workspace `piefed-for-everything` and is vendored in [Everything Vercel](https://github.com/everything-gripe/everything-vercel) until `everything-gripe/piefed-for-everything` is created.
 - Hive for Everything: Work in progress.
 
 **Clients:**
